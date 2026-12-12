@@ -7,6 +7,6 @@ import ua.edu.ucu.apps.orders.order.Item;
 public class PostDeliveryStrategy implements Delivery {
     @Override
     public String deliver(List<Item> items) {
-        throw new UnsupportedOperationException("TODO");
+        return "Ukrposhta tracking: " + items.size() + " item(s)";
     }
 }
